@@ -1,14 +1,16 @@
 # ZChain
 
-**A blockchain-native compression engine with negotiated models for each serialization family.**
+ZChain is Zetako's proprietary lossless compression engine for blockchain data. It selects compression models for native serialization formats and preserves exact byte reconstruction.
 
-ZChain is Zetako's proprietary lossless compression technology for blockchain data paths. This public repository documents the **evolution of the product**, benchmark methodology, blockchain-specific use cases, reproducible results, and the boundary between measured evidence and future integration work.
+## Benchmarks and support status
 
-ZChain is not being developed as a generic “compress everything” library. A blockchain runtime already knows whether it is handling a block, receipt, RLP payload, signature, account key or consensus result. The product direction is to use that knowledge instead of spending CPU rediscovering it.
+| Evidence | Workload and result | Report |
+| --- | --- | --- |
+| **December 2026 · Experimental development build** | On transaction RLP from 12 Ethereum blocks, Zchain_X used **1.29% fewer compressed bytes** than ZChain 8. The worker study measured throughput over independent frames. | [December Alloy/RLP research](docs/ZCHAIN_X_ALLOY_RLP_2026-12-04.md) |
+| **August 2026 · Supported native Ethereum integration** | The ZChain 8 Alloy/RLP schema model saved **63.82%** on a separate 24-block sample. | [Supported schema benchmark](docs/ZCHAIN_8_ETHEREUM_SCHEMA_DIRECT_ALLOY_SUPPORTED_REPORT.md) |
+| **August 2026 · Multi-chain reference** | The Reth JSON workload saved **82.37%**. The report also covers Solana RPC, CometBFT and Agave. | [Multi-chain benchmark](docs/ZCHAIN_BLOCKCHAIN_C_1_2_0_M4_BENCH_REPORT.md) |
 
-> **Goal:** reduce bytes moved or stored by blockchain infrastructure while keeping reconstruction exact and processing cost low enough for the path being optimized.
-
----
+The RLP and JSON tests use different inputs. Each report identifies its build, baseline and timing scope. [Support by chain and model](docs/MODEL_MATRIX.md) · [Evidence guide](docs/README.md)
 
 ## Product evolution — from v3 to the Blockchain Engine
 
@@ -82,11 +84,10 @@ The end-to-end adapter measurement is reported separately: **58.28 MiB/s seriali
 
 [Open the direct Alloy/Reth supported benchmark →](docs/ZCHAIN_8_ETHEREUM_SCHEMA_DIRECT_ALLOY_SUPPORTED_REPORT.md)
 
-The [December 2026 Zchain_X research note](docs/ZCHAIN_X_ALLOY_RLP_2026-12-04.md) reports codec-only measurements on a separate 12-block corpus and parallel processing of independent frames.
 
 ---
 
-## Latest multi-chain reference run
+## August 2026 multi-chain reference run
 
 The existing Apple M4 native C reference run remains the current public summary for Ethereum JSON, Solana RPC, CometBFT and Agave ledger-source payloads.
 
