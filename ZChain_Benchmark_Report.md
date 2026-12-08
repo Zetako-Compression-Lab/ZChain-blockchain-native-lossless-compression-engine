@@ -2,7 +2,7 @@
 # ZCHAIN Compression Benchmark Report
 **Author:** Zetako Compression Lab  
 **Date:** October 2025  
-**Repository:** [Zetako-Compression-Lab](https://github.com/organizations/Zetako-Compression-Lab)
+**Repository:** [ZChain](https://github.com/Zetako-Compression-Lab/ZChain-blockchain-native-lossless-compression-engine)
 
 ---
 
@@ -139,7 +139,8 @@ All rights reserved.
 
 For technical inquiries or collaborations:  
 **Zetako Compression Lab**  
-GitHub → [Zetako-Compression-Lab](https://github.com/organizations/Zetako-Compression-Lab)  
+
+GitHub → [Zetako-Compression-Lab](https://github.com/Zetako-Compression-Lab)
 Core domains: C / C++ / Rust / Python / Solidity / Blockchain Infrastructure / MCU Compression.
 
 ---

@@ -16,11 +16,15 @@ This directory is organized as a public engineering and product map rather than 
 - [Benchmark methodology](METHODOLOGY.md)
 - [ZChain vs established codecs](COMPRESSION_COMPARISON.md)
 
-## Latest native Ethereum milestone
+## Supported native Ethereum milestone
 
 - [ZChain 8 `ETHEREUM_SCHEMA` — direct Alloy/Reth supported benchmark](ZCHAIN_8_ETHEREUM_SCHEMA_DIRECT_ALLOY_SUPPORTED_REPORT.md)
 
 This report documents the supported native RLP path: 24 real Ethereum blocks, 5,246 native Alloy transactions, direct `zchain_bc_stream_*` integration, and separate `codec_only` versus `serializer_to_frame` measurements.
+
+## December 2026 native Ethereum research
+
+- [Experimental Zchain_X Alloy/RLP benchmark](ZCHAIN_X_ALLOY_RLP_2026-12-04.md). Codec-only measurements on a 12-block corpus and worker scaling on independent frames.
 
 ## Multi-chain reference benchmark
 
