@@ -82,6 +82,8 @@ The end-to-end adapter measurement is reported separately: **58.28 MiB/s seriali
 
 [Open the direct Alloy/Reth supported benchmark →](docs/ZCHAIN_8_ETHEREUM_SCHEMA_DIRECT_ALLOY_SUPPORTED_REPORT.md)
 
+The [December 2026 Zchain_X research note](docs/ZCHAIN_X_ALLOY_RLP_2026-12-04.md) reports codec-only measurements on a separate 12-block corpus and parallel processing of independent frames.
+
 ---
 
 ## Latest multi-chain reference run
